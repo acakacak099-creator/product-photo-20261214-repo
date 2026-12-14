@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Product Photo Prompt Formula": one reusable fill-in prompt formula plus one filled example that turns any small product into a studio-quality e-commerce photo, under 120 words and 780 characters, written by main.py to /output/entry.txt.
